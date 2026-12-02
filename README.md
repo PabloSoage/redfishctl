@@ -129,6 +129,8 @@ redfishctl config set --verify-tls true
 
 ![Sensors tab, all sensors](docs/screenshots/sensors.png)
 
+![Power tab](docs/screenshots/power.png)
+
 ![Logs tab](docs/screenshots/logs.png)
 
 The screenshots are of a Gigabyte T181-G20 with four V100s, taken from the real interface; the address in the title is replaced and the serial number line removed.
