@@ -9,7 +9,7 @@ use crate::models::{Power, Status, System, Thermal};
 
 /// These paths are what the Redfish schema prescribes, and `Self` is the
 /// conventional singleton id. A BMC that names them differently would need the
-/// collections walked first; `bmctl raw /redfish/v1/Chassis` shows the real ids.
+/// collections walked first; `redfishctl raw /redfish/v1/Chassis` shows the real ids.
 const SYSTEM: &str = "/redfish/v1/Systems/Self";
 const POWER: &str = "/redfish/v1/Chassis/Self/Power";
 const THERMAL: &str = "/redfish/v1/Chassis/Self/Thermal";
@@ -51,7 +51,7 @@ pub fn config_set(
     }
     let path = config::save(&cfg)?;
     println!("Saved to {}", path.display());
-    println!("Check it with `bmctl config test`.");
+    println!("Check it with `redfishctl config test`.");
     Ok(())
 }
 

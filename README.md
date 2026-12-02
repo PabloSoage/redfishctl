@@ -21,6 +21,10 @@ one keystroke apart and the keys for the current tab are always on screen.
  a all  t temps  f fans  v volts  p problems  enter chart  e edit threshold
 ```
 
+This is how it looks after about ten minutes on a running server, with a sensor picked from the Sensors tab to chart below the power draw:
+
+![Charts tab: power draw and CPU0 temperature over about ten minutes](docs/screenshots/charts.png)
+
 The subcommands below still exist, because scripts need them.
 
 ```
@@ -120,6 +124,14 @@ redfishctl config set --verify-tls true
 | **Charts** | Power over time, plus any sensor you pick |
 | **Power** | On, shutdown, force-off, reset — each asks first |
 | **Logs** | Event log as a table: when, severity, sensor type, event. `enter` opens the raw entry |
+
+![Overview tab](docs/screenshots/overview.png)
+
+![Sensors tab, all sensors](docs/screenshots/sensors.png)
+
+![Logs tab](docs/screenshots/logs.png)
+
+The screenshots are of a Gigabyte T181-G20 with four V100s, taken from the real interface; the address in the title is replaced and the serial number line removed.
 
 Faults are pulled out into their own panel on the Overview rather than being a colour buried in
 a list of ninety, because the question that tab answers is "is it fine?".

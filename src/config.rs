@@ -51,14 +51,14 @@ pub fn load() -> Result<Config> {
     let p = path()?;
     let text = std::fs::read_to_string(&p).with_context(|| {
         format!(
-            "no configuration at {}\n\nRun `bmctl config set --host <ip>` first.",
+            "no configuration at {}\n\nRun `redfishctl config set --host <ip>` first.",
             p.display()
         )
     })?;
     let cfg: Config =
         toml::from_str(&text).with_context(|| format!("{} is not valid TOML", p.display()))?;
     if cfg.host.is_empty() {
-        anyhow::bail!("no host configured. Run `bmctl config set --host <ip>`.");
+        anyhow::bail!("no host configured. Run `redfishctl config set --host <ip>`.");
     }
     Ok(cfg)
 }
