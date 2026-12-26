@@ -202,6 +202,11 @@ the real ids.
 Every field is optional on the way in, so a BMC that implements less of the standard shows less
 rather than failing.
 
+## Support
+
+This is made in spare time and given away. If it is useful to you, you can
+[buy me a coffee on Ko-fi](https://ko-fi.com/pablosoage). Nothing is locked behind it.
+
 ## License
 
 MIT
